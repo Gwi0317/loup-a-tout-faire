@@ -1,0 +1,54 @@
+name: studio
+on:
+  push:
+    branches: [main]
+    paths: ['commandes/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: studio
+  cancel-in-progress: true
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "parts=$(python3 studio/parts.py)" >> "$GITHUB_OUTPUT"
+  fabrique:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJson(needs.prepare.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/studio
+          key: studio-${{ hashFiles('studio/cache.txt') }}
+      - run: bash studio/lance.sh ${{ matrix.part }} ${{ strategy.job-total }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sortie-${{ matrix.part }}
+          path: sortie
+  range:
+    needs: fabrique
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: recu
+          merge-multiple: true
+      - run: bash studio/range.sh
