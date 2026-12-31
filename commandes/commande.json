@@ -1,156 +1,219 @@
 {
- "but": "casting 2",
+ "but": "essai des 5 conteuses sur notre texte",
  "machines": 16,
- "graine": 20,
+ "graine": 50,
  "cfg": 2.0,
  "pas": 10,
  "repliques": [
   {
-   "id": "Na",
-   "texte": "Bonjour et bienvenue à bord ! Aujourd'hui, nous allons découvrir les plus beaux quartiers de Paris. Attachez vos ceintures et profitez du voyage !",
-   "jeu": "Cheerful young woman, warm smile in her voice, like a tour guide welcoming visitors on a sunny morning",
-   "prises": 8,
-   "cfg": 2.0
+   "id": "v1as",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v1",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Nb",
-   "texte": "Il était une fois… un loup ! Oh non, pas un gentil petit loup. Le Grand Méchant Loup ! Mais ce matin-là, il en avait assez. Et devine ce qu'il a fait ?",
-   "jeu": "Cheerful young woman, warm smile in her voice, like a storyteller reading a funny fairy tale to laughing children",
-   "prises": 6,
-   "cfg": 2.0
+   "id": "v1aj",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v1",
+   "jeu": "amused, sharing a funny secret",
+   "prises": 2
   },
   {
-   "id": "Nc",
-   "texte": "Il était une fois… un loup ! Oh non, pas un gentil petit loup. Le Grand Méchant Loup ! Mais ce matin-là, il en avait assez. Et devine ce qu'il a fait ?",
-   "jeu": "Warm woman in her thirties, amused and mischievous, like a mother telling a bedtime story full of surprises",
-   "prises": 6,
-   "cfg": 2.0
+   "id": "v1bs",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v1",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Nd",
-   "texte": "Il était une fois… un loup ! Oh non, pas un gentil petit loup. Le Grand Méchant Loup ! Mais ce matin-là, il en avait assez. Et devine ce qu'il a fait ?",
-   "jeu": "Enthusiastic theatre actress telling a fairy tale to children, big expressive intonation, suspense and surprise",
-   "prises": 6,
-   "cfg": 2.0
+   "id": "v1bj",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v1",
+   "jeu": "surprised, laughing",
+   "prises": 2
   },
   {
-   "id": "La",
-   "texte": "J'arrête ! Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans. Ah non. Non, non, non ! J'avais dit non.",
-   "jeu": "Raspy old man, grumpy",
-   "prises": 4,
-   "cfg": 2.0
+   "id": "v1cs",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v1",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Lb",
-   "texte": "J'arrête ! Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans. Ah non. Non, non, non ! J'avais dit non.",
-   "jeu": "Big bad wolf from a cartoon, deep growling voice, grumpy and tired",
-   "prises": 4,
-   "cfg": 2.0
+   "id": "v1cj",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v1",
+   "jeu": "sad, soft and slow, almost whispering",
+   "prises": 2
   },
   {
-   "id": "Lc",
-   "texte": "J'arrête ! Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans. Ah non. Non, non, non ! J'avais dit non.",
-   "jeu": "Deep raspy middle-aged man, sulking and annoyed",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v2as",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v2",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Pa",
-   "texte": "Mais alors… on ne va plus jamais courir ? Oh ! J'ai une idée ! Un masque, tout en paille ! Comme ça, personne ne verra tes dents.",
-   "jeu": "Little boy, excited",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v2aj",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v2",
+   "jeu": "amused, sharing a funny secret",
+   "prises": 2
   },
   {
-   "id": "Pb",
-   "texte": "Mais alors… on ne va plus jamais courir ? Oh ! J'ai une idée ! Un masque, tout en paille ! Comme ça, personne ne verra tes dents.",
-   "jeu": "Tiny piglet from a cartoon, squeaky voice, naive and enthusiastic",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v2bs",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v2",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Ba",
-   "texte": "Moi, j'ai mieux ! Un grand panneau en bois. Tu danses derrière, on ne voit que ta main. Alors, qui est le plus malin ?",
-   "jeu": "Little boy, proud and boastful",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v2bj",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v2",
+   "jeu": "surprised, laughing",
+   "prises": 2
   },
   {
-   "id": "Bb",
-   "texte": "Moi, j'ai mieux ! Un grand panneau en bois. Tu danses derrière, on ne voit que ta main. Alors, qui est le plus malin ?",
-   "jeu": "Cheeky cartoon piglet, nasal voice, show-off",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v2cs",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v2",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Ka",
-   "texte": "Monsieur le loup ! C'est Cendrillon ! Mais alors… qui va au bal, ce soir ? J'ai une idée. Mais celle-là est difficile.",
-   "jeu": "Little boy, serious and clever",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v2cj",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v2",
+   "jeu": "sad, soft and slow, almost whispering",
+   "prises": 2
   },
   {
-   "id": "Kb",
-   "texte": "Monsieur le loup ! C'est Cendrillon ! Mais alors… qui va au bal, ce soir ? J'ai une idée. Mais celle-là est difficile.",
-   "jeu": "Clever cartoon piglet, calm and kind voice",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v3as",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v3",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Ca",
-   "texte": "Tous les soirs, c'est pareil ! Je danse, minuit sonne, je cours, et je perds ma pantoufle. J'en ai marre ! Ce soir, je reste au chaud, avec un bon chocolat.",
-   "jeu": "Young woman, exasperated, complaining loudly on the phone",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v3aj",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v3",
+   "jeu": "amused, sharing a funny secret",
+   "prises": 2
   },
   {
-   "id": "Cb",
-   "texte": "Tous les soirs, c'est pareil ! Je danse, minuit sonne, je cours, et je perds ma pantoufle. J'en ai marre ! Ce soir, je reste au chaud, avec un bon chocolat.",
-   "jeu": "Fairy tale princess who has had enough, dramatic and funny",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v3bs",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v3",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Ra",
-   "texte": "Bonsoir, mademoiselle. Vous avez la main… très poilue. Oh ! C'est très original.",
-   "jeu": "Young man, polite and shy",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v3bj",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v3",
+   "jeu": "surprised, laughing",
+   "prises": 2
   },
   {
-   "id": "Rb",
-   "texte": "Bonsoir, mademoiselle. Vous avez la main… très poilue. Oh ! C'est très original.",
-   "jeu": "Prince charming, elegant and surprised",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v3cs",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v3",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Ga",
-   "texte": "Moi, je veux bien danser avec toi. Mais attention à mes pieds !",
-   "jeu": "Little girl, shy and tender",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v3cj",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v3",
+   "jeu": "sad, soft and slow, almost whispering",
+   "prises": 2
   },
   {
-   "id": "Gb",
-   "texte": "Moi, je veux bien danser avec toi. Mais attention à mes pieds !",
-   "jeu": "Little girl, excited",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v4as",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v4",
+   "suite": true,
+   "prises": 2
   },
   {
-   "id": "Ia",
-   "texte": "Oh ! Quelle jolie robe ! Et quelles jolies boucles ! Mais… c'est le loup !",
-   "jeu": "Posh old lady, amazed",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v4aj",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v4",
+   "jeu": "amused, sharing a funny secret",
+   "prises": 2
   },
   {
-   "id": "Ib",
-   "texte": "Oh ! Quelle jolie robe ! Et quelles jolies boucles ! Mais… c'est le loup !",
-   "jeu": "Theatrical woman at a ball, delighted then frightened",
-   "prises": 3,
-   "cfg": 2.0
+   "id": "v4bs",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v4",
+   "suite": true,
+   "prises": 2
+  },
+  {
+   "id": "v4bj",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v4",
+   "jeu": "surprised, laughing",
+   "prises": 2
+  },
+  {
+   "id": "v4cs",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v4",
+   "suite": true,
+   "prises": 2
+  },
+  {
+   "id": "v4cj",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v4",
+   "jeu": "sad, soft and slow, almost whispering",
+   "prises": 2
+  },
+  {
+   "id": "v5as",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v5",
+   "suite": true,
+   "prises": 2
+  },
+  {
+   "id": "v5aj",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v5",
+   "jeu": "amused, sharing a funny secret",
+   "prises": 2
+  },
+  {
+   "id": "v5bs",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v5",
+   "suite": true,
+   "prises": 2
+  },
+  {
+   "id": "v5bj",
+   "texte": "Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau.",
+   "voix": "v5",
+   "jeu": "surprised, laughing",
+   "prises": 2
+  },
+  {
+   "id": "v5cs",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v5",
+   "suite": true,
+   "prises": 2
+  },
+  {
+   "id": "v5cj",
+   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
+   "voix": "v5",
+   "jeu": "sad, soft and slow, almost whispering",
+   "prises": 2
   }
  ]
 }
