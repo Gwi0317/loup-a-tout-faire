@@ -1,87 +1,156 @@
 {
- "but": "casting des voix",
- "machines": 6,
- "graine": 7,
+ "but": "casting 2",
+ "machines": 16,
+ "graine": 20,
  "cfg": 2.0,
  "pas": 10,
  "repliques": [
   {
-   "id": "N1",
-   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle. Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau. Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
-   "jeu": "Cheerful young woman, warm smile in her voice, lively storyteller telling a funny tale to small children, very expressive and playful, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Na",
+   "texte": "Bonjour et bienvenue à bord ! Aujourd'hui, nous allons découvrir les plus beaux quartiers de Paris. Attachez vos ceintures et profitez du voyage !",
+   "jeu": "Cheerful young woman, warm smile in her voice, like a tour guide welcoming visitors on a sunny morning",
+   "prises": 8,
+   "cfg": 2.0
   },
   {
-   "id": "N2",
-   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle. Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau. Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
-   "jeu": "Young French mother telling a funny story to her child at bedtime, natural and tender voice, amused, whispering then laughing, full of suspense, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Nb",
+   "texte": "Il était une fois… un loup ! Oh non, pas un gentil petit loup. Le Grand Méchant Loup ! Mais ce matin-là, il en avait assez. Et devine ce qu'il a fait ?",
+   "jeu": "Cheerful young woman, warm smile in her voice, like a storyteller reading a funny fairy tale to laughing children",
+   "prises": 6,
+   "cfg": 2.0
   },
   {
-   "id": "N3",
-   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle. Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau. Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
-   "jeu": "Experienced theatre actress in her forties, rich warm voice, great storyteller for children, big dramatic range, mischievous, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Nc",
+   "texte": "Il était une fois… un loup ! Oh non, pas un gentil petit loup. Le Grand Méchant Loup ! Mais ce matin-là, il en avait assez. Et devine ce qu'il a fait ?",
+   "jeu": "Warm woman in her thirties, amused and mischievous, like a mother telling a bedtime story full of surprises",
+   "prises": 6,
+   "cfg": 2.0
   },
   {
-   "id": "N4",
-   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque… et le pied coincé dans une toute petite pantoufle. Pouf ! Plus personne ! Même le prince s'est caché derrière le rideau. Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
-   "jeu": "Bright young woman, children's television host, energetic, smiling, mischievous and very expressive, telling a fairy tale, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Nd",
+   "texte": "Il était une fois… un loup ! Oh non, pas un gentil petit loup. Le Grand Méchant Loup ! Mais ce matin-là, il en avait assez. Et devine ce qu'il a fait ?",
+   "jeu": "Enthusiastic theatre actress telling a fairy tale to children, big expressive intonation, suspense and surprise",
+   "prises": 6,
+   "cfg": 2.0
   },
   {
-   "id": "L1",
-   "texte": "J'arrête. Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans. Ah non. Non, non, non. J'avais dit non.",
-   "jeu": "Grumpy middle-aged man, very deep gravelly voice, tired and annoyed, comic cartoon big bad wolf, sighing, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "La",
+   "texte": "J'arrête ! Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans. Ah non. Non, non, non ! J'avais dit non.",
+   "jeu": "Raspy old man, grumpy",
+   "prises": 4,
+   "cfg": 2.0
   },
   {
-   "id": "L2",
-   "texte": "J'arrête. Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans. Ah non. Non, non, non. J'avais dit non.",
-   "jeu": "Old bear-like man, deep raspy growling voice, grumbling and sulking, funny animated film character, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Lb",
+   "texte": "J'arrête ! Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans. Ah non. Non, non, non ! J'avais dit non.",
+   "jeu": "Big bad wolf from a cartoon, deep growling voice, grumpy and tired",
+   "prises": 4,
+   "cfg": 2.0
   },
   {
-   "id": "P1",
-   "texte": "Mais alors… on ne va plus jamais courir ? Un masque, tout en paille ! Comme ça, personne ne verra tes dents. Ben oui ! C'est nous qui l'avons cousue !",
-   "jeu": "Excited little boy, high-pitched voice, naive and enthusiastic, funny cartoon piglet, speaking fast, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Lc",
+   "texte": "J'arrête ! Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans. Ah non. Non, non, non ! J'avais dit non.",
+   "jeu": "Deep raspy middle-aged man, sulking and annoyed",
+   "prises": 3,
+   "cfg": 2.0
   },
   {
-   "id": "B1",
-   "texte": "Et nous, on fait quoi, toute la journée ? Moi, j'ai mieux ! Un grand panneau en bois. Tu danses derrière, on ne voit que ta main.",
-   "jeu": "Confident young boy, slightly nasal cheeky voice, show-off, funny cartoon piglet, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Pa",
+   "texte": "Mais alors… on ne va plus jamais courir ? Oh ! J'ai une idée ! Un masque, tout en paille ! Comme ça, personne ne verra tes dents.",
+   "jeu": "Little boy, excited",
+   "prises": 3,
+   "cfg": 2.0
   },
   {
-   "id": "K1",
-   "texte": "Monsieur le loup ! C'est Cendrillon ! Mais alors… qui va au bal, ce soir ? J'ai une autre idée. Mais celle-là est difficile.",
-   "jeu": "Serious clever boy, calm and thoughtful voice, wearing a hard hat, funny cartoon piglet, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Pb",
+   "texte": "Mais alors… on ne va plus jamais courir ? Oh ! J'ai une idée ! Un masque, tout en paille ! Comme ça, personne ne verra tes dents.",
+   "jeu": "Tiny piglet from a cartoon, squeaky voice, naive and enthusiastic",
+   "prises": 3,
+   "cfg": 2.0
   },
   {
-   "id": "C1",
+   "id": "Ba",
+   "texte": "Moi, j'ai mieux ! Un grand panneau en bois. Tu danses derrière, on ne voit que ta main. Alors, qui est le plus malin ?",
+   "jeu": "Little boy, proud and boastful",
+   "prises": 3,
+   "cfg": 2.0
+  },
+  {
+   "id": "Bb",
+   "texte": "Moi, j'ai mieux ! Un grand panneau en bois. Tu danses derrière, on ne voit que ta main. Alors, qui est le plus malin ?",
+   "jeu": "Cheeky cartoon piglet, nasal voice, show-off",
+   "prises": 3,
+   "cfg": 2.0
+  },
+  {
+   "id": "Ka",
+   "texte": "Monsieur le loup ! C'est Cendrillon ! Mais alors… qui va au bal, ce soir ? J'ai une idée. Mais celle-là est difficile.",
+   "jeu": "Little boy, serious and clever",
+   "prises": 3,
+   "cfg": 2.0
+  },
+  {
+   "id": "Kb",
+   "texte": "Monsieur le loup ! C'est Cendrillon ! Mais alors… qui va au bal, ce soir ? J'ai une idée. Mais celle-là est difficile.",
+   "jeu": "Clever cartoon piglet, calm and kind voice",
+   "prises": 3,
+   "cfg": 2.0
+  },
+  {
+   "id": "Ca",
    "texte": "Tous les soirs, c'est pareil ! Je danse, minuit sonne, je cours, et je perds ma pantoufle. J'en ai marre ! Ce soir, je reste au chaud, avec un bon chocolat.",
-   "jeu": "Young woman, exasperated and lively, dramatic complaining on the phone, fairy tale princess who has had enough, funny, native French speaker from France, no foreign accent",
-   "prises": 2
+   "jeu": "Young woman, exasperated, complaining loudly on the phone",
+   "prises": 3,
+   "cfg": 2.0
   },
   {
-   "id": "R1",
-   "texte": "Vous avez la main… très poilue. Oh ! C'est très original.",
-   "jeu": "Elegant young man, polite and a bit naive prince charming, light voice, hesitant and surprised, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Cb",
+   "texte": "Tous les soirs, c'est pareil ! Je danse, minuit sonne, je cours, et je perds ma pantoufle. J'en ai marre ! Ce soir, je reste au chaud, avec un bon chocolat.",
+   "jeu": "Fairy tale princess who has had enough, dramatic and funny",
+   "prises": 3,
+   "cfg": 2.0
   },
   {
-   "id": "G1",
-   "texte": "Moi, je veux bien. Mais attention à mes pieds !",
-   "jeu": "Shy sweet six-year-old little girl, tiny clear voice, brave and tender, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Ra",
+   "texte": "Bonsoir, mademoiselle. Vous avez la main… très poilue. Oh ! C'est très original.",
+   "jeu": "Young man, polite and shy",
+   "prises": 3,
+   "cfg": 2.0
   },
   {
-   "id": "I1",
-   "texte": "Oh ! Quelle jolie robe ! Oh ! Quelles jolies boucles !",
-   "jeu": "Posh elderly lady at a ball, amazed and affected, theatrical, funny, native French speaker from France, no foreign accent",
-   "prises": 2
+   "id": "Rb",
+   "texte": "Bonsoir, mademoiselle. Vous avez la main… très poilue. Oh ! C'est très original.",
+   "jeu": "Prince charming, elegant and surprised",
+   "prises": 3,
+   "cfg": 2.0
+  },
+  {
+   "id": "Ga",
+   "texte": "Moi, je veux bien danser avec toi. Mais attention à mes pieds !",
+   "jeu": "Little girl, shy and tender",
+   "prises": 3,
+   "cfg": 2.0
+  },
+  {
+   "id": "Gb",
+   "texte": "Moi, je veux bien danser avec toi. Mais attention à mes pieds !",
+   "jeu": "Little girl, excited",
+   "prises": 3,
+   "cfg": 2.0
+  },
+  {
+   "id": "Ia",
+   "texte": "Oh ! Quelle jolie robe ! Et quelles jolies boucles ! Mais… c'est le loup !",
+   "jeu": "Posh old lady, amazed",
+   "prises": 3,
+   "cfg": 2.0
+  },
+  {
+   "id": "Ib",
+   "texte": "Oh ! Quelle jolie robe ! Et quelles jolies boucles ! Mais… c'est le loup !",
+   "jeu": "Theatrical woman at a ball, delighted then frightened",
+   "prises": 3,
+   "cfg": 2.0
   }
  ]
 }
