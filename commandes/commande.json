@@ -1,149 +1,51 @@
 {
- "but": "reprises",
- "machines": 18,
- "graine": 300,
+ "but": "deux repliques plus claires",
+ "machines": 3,
+ "graine": 700,
  "cfg": 2.0,
  "pas": 10,
  "repliques": [
   {
-   "id": "l9s",
+   "id": "l1a",
+   "texte": "Ne me regarde pas.",
+   "jeu": "grumpy, clear, slow",
+   "voix": "L",
+   "prises": 4
+  },
+  {
+   "id": "l1b",
+   "texte": "Ne me regarde pas !",
+   "jeu": "annoyed, speaking clearly",
+   "voix": "L",
+   "prises": 4
+  },
+  {
+   "id": "l1c",
+   "texte": "Ne me regarde pas…",
+   "jeu": "ashamed, low voice, every word clear",
+   "voix": "L",
+   "prises": 4
+  },
+  {
+   "id": "l9a",
    "texte": "C'est un gant.",
+   "jeu": "deadpan, slow, clear",
    "voix": "L",
-   "prises": 5,
-   "suite": true
+   "prises": 4
   },
   {
-   "id": "l9j",
+   "id": "l9b",
    "texte": "C'est… un gant.",
+   "jeu": "embarrassed lie, clear",
    "voix": "L",
-   "prises": 4,
-   "jeu": "deadpan, embarrassed"
+   "prises": 4
   },
   {
-   "id": "l11s",
-   "texte": "Bonsoir. Je ne suis pas Cendrillon. Je suis un loup.",
+   "id": "l9c",
+   "texte": "C'est un gant !",
+   "jeu": "defensive, clear",
    "voix": "L",
-   "prises": 6,
-   "suite": true
-  },
-  {
-   "id": "l11j",
-   "texte": "Bonsoir. Je ne suis pas Cendrillon. Je suis… un loup.",
-   "voix": "L",
-   "prises": 5,
-   "jeu": "shy, sincere, slow and clear"
-  },
-  {
-   "id": "l14s",
-   "texte": "Ah ! Enfin !",
-   "voix": "L",
-   "prises": 5,
-   "suite": true
-  },
-  {
-   "id": "l14j",
-   "texte": "Ah ! Enfin !",
-   "voix": "L",
-   "prises": 4,
-   "jeu": "huge relief"
-  },
-  {
-   "id": "i3s",
-   "texte": "Oh ! Quelles grandes dents !",
-   "voix": "I3",
-   "prises": 5,
-   "suite": true
-  },
-  {
-   "id": "i3j",
-   "texte": "Oh ! Quelles grandes dents !",
-   "voix": "I3",
-   "prises": 3,
-   "jeu": "amazed, clear"
-  },
-  {
-   "id": "n21s",
-   "texte": "Tu as trouvé ? Chut ! Ne dis rien au loup.",
-   "voix": "v1",
-   "prises": 6,
-   "suite": true
-  },
-  {
-   "id": "n21j",
-   "texte": "Tu as trouvé ? Chut ! Ne dis rien au loup.",
-   "voix": "v1",
-   "prises": 4,
-   "jeu": "whispering a secret, clear articulation"
-  },
-  {
-   "id": "n10j",
-   "texte": "[laughing] Raté ! La paille, ça chatouille.",
-   "voix": "v1",
-   "prises": 4,
-   "jeu": "amused"
-  },
-  {
-   "id": "n1s",
-   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque, et le pied coincé dans une toute petite pantoufle.",
-   "voix": "v1",
-   "prises": 4,
-   "suite": true
-  },
-  {
-   "id": "x-L-pfiou",
-   "texte": "Pfiou… Oh là là.",
-   "voix": "L",
-   "prises": 4,
-   "jeu": "long tired sigh"
-  },
-  {
-   "id": "x-L-haaa",
-   "texte": "Aaah…",
-   "voix": "L",
-   "prises": 4,
-   "jeu": "very relieved sigh"
-  },
-  {
-   "id": "x-L-pff",
-   "texte": "Pfff…",
-   "voix": "L",
-   "prises": 4,
-   "jeu": "sulking"
-  },
-  {
-   "id": "x-L-hmm",
-   "texte": "Hmm…",
-   "voix": "L",
-   "prises": 4,
-   "jeu": "thinking"
-  },
-  {
-   "id": "x-L-ouf",
-   "texte": "Ouf…",
-   "voix": "L",
-   "prises": 4,
-   "jeu": "relieved"
-  },
-  {
-   "id": "x-G-hihi",
-   "texte": "Hi hi hi !",
-   "voix": "G",
-   "prises": 4,
-   "suite": true
-  },
-  {
-   "id": "x-P-hihi",
-   "texte": "Hi hi hi hi !",
-   "voix": "P",
-   "prises": 3,
-   "suite": true
-  },
-  {
-   "id": "x-K-hihi",
-   "texte": "Hé hé hé !",
-   "voix": "K",
-   "prises": 3,
-   "suite": true
+   "prises": 4
   }
  ]
 }
