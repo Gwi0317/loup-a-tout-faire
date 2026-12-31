@@ -1,1059 +1,149 @@
 {
- "but": "episode 1, conteuse 1",
+ "but": "reprises",
  "machines": 18,
- "graine": 100,
+ "graine": 300,
  "cfg": 2.0,
  "pas": 10,
  "repliques": [
   {
-   "id": "n1s",
-   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque, et le pied coincé dans une toute petite pantoufle.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n1j",
-   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque, et le pied coincé dans une toute petite pantoufle.",
-   "voix": "v1",
-   "jeu": "intrigued and amused, sharing a funny secret with a child",
-   "prises": 2
-  },
-  {
-   "id": "l1s",
-   "texte": "Ne me regarde pas.",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l1j",
-   "texte": "Ne me regarde pas.",
-   "voix": "L",
-   "jeu": "grumpy, embarrassed",
-   "prises": 2
-  },
-  {
-   "id": "n2s",
-   "texte": "Comment il est arrivé là ? Tout a commencé par un coup de téléphone.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n2j",
-   "texte": "Comment il est arrivé là ? Tout a commencé par un coup de téléphone.",
-   "voix": "v1",
-   "jeu": "curious, setting up a story, smiling",
-   "prises": 2
-  },
-  {
-   "id": "n3s",
-   "texte": "Ce matin-là, le Grand Méchant Loup avait une grande nouvelle.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n3j",
-   "texte": "Ce matin-là, le Grand Méchant Loup avait une grande nouvelle.",
-   "voix": "v1",
-   "jeu": "solemn storyteller announcing big news, mischievous",
-   "prises": 2
-  },
-  {
-   "id": "l2s",
-   "texte": "J'arrête. Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans.",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l2j",
-   "texte": "[sigh] J'arrête. Fini de souffler sur les maisons. J'ai mal à la gorge depuis trois cents ans.",
-   "voix": "L",
-   "jeu": "tired and fed up, sighing",
-   "prises": 2
-  },
-  {
-   "id": "p1s",
-   "texte": "Mais alors… on ne va plus jamais courir ?",
-   "voix": "P",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "p1j",
-   "texte": "Mais alors… on ne va plus jamais courir ?",
-   "voix": "P",
-   "jeu": "disappointed, almost crying",
-   "prises": 2
-  },
-  {
-   "id": "b1s",
-   "texte": "Et nous, on fait quoi, toute la journée ?",
-   "voix": "B",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "b1j",
-   "texte": "Et nous, on fait quoi, toute la journée ?",
-   "voix": "B",
-   "jeu": "bored and worried",
-   "prises": 2
-  },
-  {
-   "id": "l3s",
-   "texte": "La sieste.",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l3j",
-   "texte": "La sieste.",
-   "voix": "L",
-   "jeu": "satisfied, sleepy",
-   "prises": 2
-  },
-  {
-   "id": "k0s",
-   "texte": "Allô ? … Ne quittez pas.",
-   "voix": "K",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "k0j",
-   "texte": "Allô ? … Ne quittez pas.",
-   "voix": "K",
-   "jeu": "answering the phone, professional",
-   "prises": 2
-  },
-  {
-   "id": "k1s",
-   "texte": "Monsieur le loup ! C'est Cendrillon !",
-   "voix": "K",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "k1j",
-   "texte": "Monsieur le loup ! C'est Cendrillon !",
-   "voix": "K",
-   "jeu": "calling out loudly, urgent",
-   "prises": 2
-  },
-  {
-   "id": "c1s",
-   "texte": "Tous les soirs, c'est pareil ! Je danse, minuit sonne, je cours, et je perds ma pantoufle.",
-   "voix": "C",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "c1j",
-   "texte": "Tous les soirs, c'est pareil ! Je danse, minuit sonne, je cours, et je perds ma pantoufle.",
-   "voix": "C",
-   "jeu": "exasperated, fast, complaining",
-   "prises": 2
-  },
-  {
-   "id": "c2s",
-   "texte": "J'en ai marre ! Ce soir, je reste au chaud, avec un bon chocolat.",
-   "voix": "C",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "c2j",
-   "texte": "J'en ai marre ! Ce soir, je reste au chaud, avec un bon chocolat.",
-   "voix": "C",
-   "jeu": "fed up, then cosy and delighted",
-   "prises": 2
-  },
-  {
-   "id": "k2s",
-   "texte": "Mais alors… qui va au bal, ce soir ?",
-   "voix": "K",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "k2j",
-   "texte": "Mais alors… qui va au bal, ce soir ?",
-   "voix": "K",
-   "jeu": "worried, thinking",
-   "prises": 2
-  },
-  {
-   "id": "l4s",
-   "texte": "Ah non. Non, non, non.",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l4j",
-   "texte": "Ah non. Non, non, non.",
-   "voix": "L",
-   "jeu": "panicked refusal, getting louder",
-   "prises": 2
-  },
-  {
-   "id": "l5s",
-   "texte": "J'avais dit non.",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l5j",
-   "texte": "J'avais dit non.",
-   "voix": "L",
-   "jeu": "deadpan, sulking",
-   "prises": 2
-  },
-  {
-   "id": "n4s",
-   "texte": "La robe, c'est bon. La perruque, c'est bon. Et la pantoufle…",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n4j",
-   "texte": "La robe, c'est bon. La perruque, c'est bon. Et la pantoufle…",
-   "voix": "v1",
-   "jeu": "pleased, then worried on the last words",
-   "prises": 2
-  },
-  {
-   "id": "b2s",
-   "texte": "Un ! Deux ! Trois ! Poussez !",
-   "voix": "B",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "b2j",
-   "texte": "Un ! Deux ! Trois ! Poussez !",
-   "voix": "B",
-   "jeu": "shouting orders, effort",
-   "prises": 2
-  },
-  {
-   "id": "l6s",
-   "texte": "Aïe.",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l6j",
-   "texte": "Aïe.",
-   "voix": "L",
-   "jeu": "in pain, sharp",
-   "prises": 2
-  },
-  {
-   "id": "n5s",
-   "texte": "C'est presque bon.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n5j",
-   "texte": "C'est presque bon.",
-   "voix": "v1",
-   "jeu": "ironic, amused",
-   "prises": 2
-  },
-  {
-   "id": "n6s",
-   "texte": "La mission est simple. Entrer au bal, danser avec le prince, et partir avant minuit.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n6j",
-   "texte": "La mission est simple. Entrer au bal, danser avec le prince, et partir avant minuit.",
-   "voix": "v1",
-   "jeu": "playful mission briefing, energetic",
-   "prises": 2
-  },
-  {
-   "id": "i1s",
-   "texte": "Oh ! Quelle jolie robe !",
-   "voix": "I1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "i1j",
-   "texte": "Oh ! Quelle jolie robe !",
-   "voix": "I1",
-   "jeu": "amazed, theatrical",
-   "prises": 2
-  },
-  {
-   "id": "i2s",
-   "texte": "Oh ! Quelles jolies boucles !",
-   "voix": "I2",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "i2j",
-   "texte": "Oh ! Quelles jolies boucles !",
-   "voix": "I2",
-   "jeu": "amazed, theatrical",
-   "prises": 2
-  },
-  {
-   "id": "i3s",
-   "texte": "Oh ! Quelles grandes dents !",
-   "voix": "I3",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "i3j",
-   "texte": "Oh ! Quelles grandes dents !",
-   "voix": "I3",
-   "jeu": "amazed, then suddenly worried",
-   "prises": 2
-  },
-  {
-   "id": "n7s",
-   "texte": "Pouf ! Plus personne. Même le prince s'est caché derrière le rideau.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n7j",
-   "texte": "Pouf ! Plus personne. Même le prince s'est caché derrière le rideau.",
-   "voix": "v1",
-   "jeu": "surprised, laughing",
-   "prises": 2
-  },
-  {
-   "id": "l7s",
-   "texte": "Et maintenant, je danse avec qui ?",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l7j",
-   "texte": "Et maintenant, je danse avec qui ?",
-   "voix": "L",
-   "jeu": "annoyed and lost",
-   "prises": 2
-  },
-  {
-   "id": "n8s",
-   "texte": "Heureusement, les trois petits cochons ont des idées. Paille a toujours la première.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n8j",
-   "texte": "Heureusement, les trois petits cochons ont des idées. Paille a toujours la première.",
-   "voix": "v1",
-   "jeu": "relieved and cheerful",
-   "prises": 2
-  },
-  {
-   "id": "p2s",
-   "texte": "Un masque, tout en paille ! Comme ça, personne ne verra tes dents.",
-   "voix": "P",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "p2j",
-   "texte": "Un masque, tout en paille ! Comme ça, personne ne verra tes dents.",
-   "voix": "P",
-   "jeu": "super excited, showing off",
-   "prises": 2
-  },
-  {
-   "id": "n9s",
-   "texte": "À ton avis, ça va marcher ?",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n9j",
-   "texte": "À ton avis, ça va marcher ?",
-   "voix": "v1",
-   "jeu": "whispering to the child, full of suspense",
-   "prises": 2
-  },
-  {
-   "id": "l8s",
-   "texte": "Ah… ah… ah…",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l8j",
-   "texte": "Ah… ah… ah…",
-   "voix": "L",
-   "jeu": "about to sneeze, breathing in",
-   "prises": 2
-  },
-  {
-   "id": "n10s",
-   "texte": "Raté ! La paille, ça chatouille.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n10j",
-   "texte": "[laughing] Raté ! La paille, ça chatouille.",
-   "voix": "v1",
-   "jeu": "bursting out laughing",
-   "prises": 2
-  },
-  {
-   "id": "b3s",
-   "texte": "Moi, j'ai mieux ! Un grand panneau en bois. Tu danses derrière, on ne voit que ta main.",
-   "voix": "B",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "b3j",
-   "texte": "Moi, j'ai mieux ! Un grand panneau en bois. Tu danses derrière, on ne voit que ta main.",
-   "voix": "B",
-   "jeu": "boasting, confident",
-   "prises": 2
-  },
-  {
-   "id": "n11s",
-   "texte": "Et là, tu crois que ça va marcher ?",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n11j",
-   "texte": "Et là, tu crois que ça va marcher ?",
-   "voix": "v1",
-   "jeu": "whispering to the child, doubtful and amused",
-   "prises": 2
-  },
-  {
-   "id": "r1s",
-   "texte": "Vous avez la main… très poilue.",
-   "voix": "R",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "r1j",
-   "texte": "Vous avez la main… très poilue.",
-   "voix": "R",
-   "jeu": "surprised, polite and hesitant",
-   "prises": 2
-  },
-  {
    "id": "l9s",
    "texte": "C'est un gant.",
    "voix": "L",
-   "suite": true,
-   "prises": 2
+   "prises": 5,
+   "suite": true
   },
   {
    "id": "l9j",
-   "texte": "C'est un gant.",
+   "texte": "C'est… un gant.",
    "voix": "L",
-   "jeu": "deadpan lie, embarrassed",
-   "prises": 2
-  },
-  {
-   "id": "n12s",
-   "texte": "Raté ! Et en plus, ça fait une bosse.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n12j",
-   "texte": "[laughing] Raté ! Et en plus, ça fait une bosse.",
-   "voix": "v1",
-   "jeu": "laughing, teasing",
-   "prises": 2
-  },
-  {
-   "id": "n13s",
-   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n13j",
-   "texte": "Il est presque minuit. Le loup s'assoit dans l'escalier. Il n'a dansé avec personne.",
-   "voix": "v1",
-   "jeu": "sad, soft and slow, almost whispering",
-   "prises": 2
-  },
-  {
-   "id": "k3s",
-   "texte": "J'ai une autre idée. Mais celle-là est difficile.",
-   "voix": "K",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "k3j",
-   "texte": "J'ai une autre idée. Mais celle-là est difficile.",
-   "voix": "K",
-   "jeu": "serious, soft",
-   "prises": 2
-  },
-  {
-   "id": "l10s",
-   "texte": "Plus difficile que la pantoufle ?",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l10j",
-   "texte": "Plus difficile que la pantoufle ?",
-   "voix": "L",
-   "jeu": "worried",
-   "prises": 2
-  },
-  {
-   "id": "k4s",
-   "texte": "Oui. Tu enlèves la perruque, et tu dis la vérité.",
-   "voix": "K",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "k4j",
-   "texte": "Oui. Tu enlèves la perruque, et tu dis la vérité.",
-   "voix": "K",
-   "jeu": "gentle and serious, slow",
-   "prises": 2
-  },
-  {
-   "id": "n14s",
-   "texte": "Alors, à ton avis… il va oser ?",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n14j",
-   "texte": "Alors, à ton avis… il va oser ?",
-   "voix": "v1",
-   "jeu": "whispering, holding her breath, great suspense",
-   "prises": 2
+   "prises": 4,
+   "jeu": "deadpan, embarrassed"
   },
   {
    "id": "l11s",
    "texte": "Bonsoir. Je ne suis pas Cendrillon. Je suis un loup.",
    "voix": "L",
-   "suite": true,
-   "prises": 2
+   "prises": 6,
+   "suite": true
   },
   {
    "id": "l11j",
-   "texte": "Bonsoir. Je ne suis pas Cendrillon. Je suis un loup.",
+   "texte": "Bonsoir. Je ne suis pas Cendrillon. Je suis… un loup.",
    "voix": "L",
-   "jeu": "shy, sincere, slow",
-   "prises": 2
-  },
-  {
-   "id": "l12s",
-   "texte": "J'ai mal aux pieds. Et j'aimerais juste danser.",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l12j",
-   "texte": "J'ai mal aux pieds. Et j'aimerais juste danser.",
-   "voix": "L",
-   "jeu": "fragile, sincere, soft",
-   "prises": 2
-  },
-  {
-   "id": "g1s",
-   "texte": "Moi, je veux bien. Mais attention à mes pieds !",
-   "voix": "G",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "g1j",
-   "texte": "Moi, je veux bien. Mais attention à mes pieds !",
-   "voix": "G",
-   "jeu": "shy then brave, tender",
-   "prises": 2
-  },
-  {
-   "id": "n15s",
-   "texte": "Alors ils ont dansé. Et le prince est sorti du rideau. Et puis tout le monde est revenu.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n15j",
-   "texte": "Alors ils ont dansé. Et le prince est sorti du rideau. Et puis tout le monde est revenu.",
-   "voix": "v1",
-   "jeu": "tender and moved, joy growing with each sentence",
-   "prises": 2
-  },
-  {
-   "id": "n16s",
-   "texte": "Minuit ! Tout redevient comme avant ! Le carrosse redevient citrouille. Et la robe du loup…",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n16j",
-   "texte": "Minuit ! Tout redevient comme avant ! Le carrosse redevient citrouille. Et la robe du loup…",
-   "voix": "v1",
-   "jeu": "urgent and dramatic, then slowing down with suspense",
-   "prises": 2
-  },
-  {
-   "id": "l13s",
-   "texte": "Elle est toujours là ?",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l13j",
-   "texte": "Elle est toujours là ?",
-   "voix": "L",
-   "jeu": "astonished, worried",
-   "prises": 2
-  },
-  {
-   "id": "p3s",
-   "texte": "Ben oui ! C'est nous qui l'avons cousue !",
-   "voix": "P",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "p3j",
-   "texte": "[laughing] Ben oui ! C'est nous qui l'avons cousue !",
-   "voix": "P",
-   "jeu": "proud, laughing",
-   "prises": 2
-  },
-  {
-   "id": "n17s",
-   "texte": "Alors le loup a couru, couru, couru. Et dans l'escalier, il a perdu quelque chose.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n17j",
-   "texte": "Alors le loup a couru, couru, couru. Et dans l'escalier, il a perdu quelque chose.",
-   "voix": "v1",
-   "jeu": "breathless, fast, running",
-   "prises": 2
+   "prises": 5,
+   "jeu": "shy, sincere, slow and clear"
   },
   {
    "id": "l14s",
-   "texte": "Enfin !",
+   "texte": "Ah ! Enfin !",
    "voix": "L",
-   "suite": true,
-   "prises": 2
+   "prises": 5,
+   "suite": true
   },
   {
    "id": "l14j",
-   "texte": "Enfin !",
+   "texte": "Ah ! Enfin !",
    "voix": "L",
-   "jeu": "huge relief",
-   "prises": 2
+   "prises": 4,
+   "jeu": "huge relief"
   },
   {
-   "id": "n18s",
-   "texte": "Le lendemain, Cendrillon a rappelé.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
+   "id": "i3s",
+   "texte": "Oh ! Quelles grandes dents !",
+   "voix": "I3",
+   "prises": 5,
+   "suite": true
   },
   {
-   "id": "n18j",
-   "texte": "Le lendemain, Cendrillon a rappelé.",
-   "voix": "v1",
-   "jeu": "light and cheerful",
-   "prises": 2
-  },
-  {
-   "id": "c3s",
-   "texte": "Merci ! J'ai passé la meilleure soirée de ma vie. Demain, j'y retourne. Mais en baskets !",
-   "voix": "C",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "c3j",
-   "texte": "Merci ! J'ai passé la meilleure soirée de ma vie. Demain, j'y retourne. Mais en baskets !",
-   "voix": "C",
-   "jeu": "thrilled, laughing",
-   "prises": 2
-  },
-  {
-   "id": "n19s",
-   "texte": "Et la pantoufle ? Le loup l'a rangée sur son étagère. C'est sa toute première mission.",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n19j",
-   "texte": "Et la pantoufle ? Le loup l'a rangée sur son étagère. C'est sa toute première mission.",
-   "voix": "v1",
-   "jeu": "tender, proud, slow",
-   "prises": 2
-  },
-  {
-   "id": "l15s",
-   "texte": "Et la dernière.",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l15j",
-   "texte": "Et la dernière.",
-   "voix": "L",
-   "jeu": "grumbling",
-   "prises": 2
-  },
-  {
-   "id": "l16s",
-   "texte": "Oh non.",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "l16j",
-   "texte": "[sigh] Oh non.",
-   "voix": "L",
-   "jeu": "desperate, sighing",
-   "prises": 2
-  },
-  {
-   "id": "n20s",
-   "texte": "Qui peut bien appeler ? Écoute. Il est en bois. Il a un petit chapeau pointu. Et quand il dit un mensonge…",
-   "voix": "v1",
-   "suite": true,
-   "prises": 2
-  },
-  {
-   "id": "n20j",
-   "texte": "Qui peut bien appeler ? Écoute. Il est en bois. Il a un petit chapeau pointu. Et quand il dit un mensonge…",
-   "voix": "v1",
-   "jeu": "mysterious, playful riddle, slow with pauses",
-   "prises": 2
+   "id": "i3j",
+   "texte": "Oh ! Quelles grandes dents !",
+   "voix": "I3",
+   "prises": 3,
+   "jeu": "amazed, clear"
   },
   {
    "id": "n21s",
    "texte": "Tu as trouvé ? Chut ! Ne dis rien au loup.",
    "voix": "v1",
-   "suite": true,
-   "prises": 2
+   "prises": 6,
+   "suite": true
   },
   {
    "id": "n21j",
    "texte": "Tu as trouvé ? Chut ! Ne dis rien au loup.",
    "voix": "v1",
-   "jeu": "giggling, whispering a secret",
-   "prises": 2
+   "prises": 4,
+   "jeu": "whispering a secret, clear articulation"
   },
   {
-   "id": "l17s",
-   "texte": "Allô ?",
-   "voix": "L",
-   "suite": true,
-   "prises": 2
+   "id": "n10j",
+   "texte": "[laughing] Raté ! La paille, ça chatouille.",
+   "voix": "v1",
+   "prises": 4,
+   "jeu": "amused"
   },
   {
-   "id": "l17j",
-   "texte": "Allô ?",
-   "voix": "L",
-   "jeu": "resigned, grumbling on the phone",
-   "prises": 2
+   "id": "n1s",
+   "texte": "Tu vois ce loup ? Oui, celui avec la robe, la perruque, et le pied coincé dans une toute petite pantoufle.",
+   "voix": "v1",
+   "prises": 4,
+   "suite": true
   },
   {
    "id": "x-L-pfiou",
-   "texte": "Pfiou…",
+   "texte": "Pfiou… Oh là là.",
    "voix": "L",
-   "jeu": "long tired sigh",
-   "prises": 2
+   "prises": 4,
+   "jeu": "long tired sigh"
   },
   {
    "id": "x-L-haaa",
-   "texte": "Aaaah…",
+   "texte": "Aaah…",
    "voix": "L",
-   "jeu": "relieved, comfortable",
-   "prises": 2
-  },
-  {
-   "id": "x-L-rho",
-   "texte": "Rhooo…",
-   "voix": "L",
-   "jeu": "annoyed grumble",
-   "prises": 2
+   "prises": 4,
+   "jeu": "very relieved sigh"
   },
   {
    "id": "x-L-pff",
    "texte": "Pfff…",
    "voix": "L",
-   "jeu": "sulking, blowing air",
-   "prises": 2
+   "prises": 4,
+   "jeu": "sulking"
   },
   {
    "id": "x-L-hmm",
    "texte": "Hmm…",
    "voix": "L",
-   "jeu": "thinking, doubtful",
-   "prises": 2
-  },
-  {
-   "id": "x-L-ouille",
-   "texte": "Aïe, aïe, aïe !",
-   "voix": "L",
-   "jeu": "in pain, funny",
-   "prises": 2
-  },
-  {
-   "id": "x-L-aouh",
-   "texte": "Aouh !",
-   "voix": "L",
-   "jeu": "sharp pain",
-   "prises": 2
+   "prises": 4,
+   "jeu": "thinking"
   },
   {
    "id": "x-L-ouf",
-   "texte": "Ouf !",
+   "texte": "Ouf…",
    "voix": "L",
-   "jeu": "relieved",
-   "prises": 2
-  },
-  {
-   "id": "x-L-atchoum",
-   "texte": "Atchoum !",
-   "voix": "L",
-   "jeu": "huge loud sneeze",
-   "prises": 2
-  },
-  {
-   "id": "x-L-hehe",
-   "texte": "Hé hé hé.",
-   "voix": "L",
-   "jeu": "embarrassed laugh",
-   "prises": 2
-  },
-  {
-   "id": "x-P-hihi",
-   "texte": "[laughing] Hi hi hi !",
-   "voix": "P",
-   "jeu": "giggling",
-   "prises": 2
-  },
-  {
-   "id": "x-B-haha",
-   "texte": "[laughing] Ha ha ha !",
-   "voix": "B",
-   "jeu": "laughing out loud",
-   "prises": 2
-  },
-  {
-   "id": "x-K-hihi",
-   "texte": "[laughing] Hi hi hi !",
-   "voix": "K",
-   "jeu": "soft giggle",
-   "prises": 2
-  },
-  {
-   "id": "x-P-oh",
-   "texte": "Oh !",
-   "voix": "P",
-   "jeu": "amazed",
-   "prises": 2
-  },
-  {
-   "id": "x-B-ouais",
-   "texte": "Ouais !",
-   "voix": "B",
-   "jeu": "proud",
-   "prises": 2
-  },
-  {
-   "id": "x-P-chut",
-   "texte": "Chut !",
-   "voix": "P",
-   "jeu": "whispering",
-   "prises": 2
-  },
-  {
-   "id": "x-P-ouais",
-   "texte": "Ouais !",
-   "voix": "P",
-   "jeu": "overjoyed, shouting",
-   "prises": 2
+   "prises": 4,
+   "jeu": "relieved"
   },
   {
    "id": "x-G-hihi",
-   "texte": "[laughing] Hi hi hi !",
+   "texte": "Hi hi hi !",
    "voix": "G",
-   "jeu": "giggling",
-   "prises": 2
+   "prises": 4,
+   "suite": true
   },
   {
-   "id": "x-G-oh",
-   "texte": "Oh !",
-   "voix": "G",
-   "jeu": "amazed",
-   "prises": 2
+   "id": "x-P-hihi",
+   "texte": "Hi hi hi hi !",
+   "voix": "P",
+   "prises": 3,
+   "suite": true
   },
   {
-   "id": "x-C-ah",
-   "texte": "Ah !",
-   "voix": "C",
-   "jeu": "surprised",
-   "prises": 2
-  },
-  {
-   "id": "x-C-haha",
-   "texte": "[laughing] Ha ha ha !",
-   "voix": "C",
-   "jeu": "delighted laugh",
-   "prises": 2
-  },
-  {
-   "id": "x-R-hmm",
-   "texte": "Hmm…",
-   "voix": "R",
-   "jeu": "puzzled",
-   "prises": 2
-  },
-  {
-   "id": "x-R-oh",
-   "texte": "Oh !",
-   "voix": "R",
-   "jeu": "surprised",
-   "prises": 2
-  },
-  {
-   "id": "x-I1-oh",
-   "texte": "Oh !",
-   "voix": "I1",
-   "jeu": "amazed",
-   "prises": 2
-  },
-  {
-   "id": "x-I1-ha",
-   "texte": "Aaaah !",
-   "voix": "I1",
-   "jeu": "frightened scream",
-   "prises": 2
-  },
-  {
-   "id": "x-I2-oh",
-   "texte": "Oh !",
-   "voix": "I2",
-   "jeu": "amazed",
-   "prises": 2
-  },
-  {
-   "id": "x-I3-oh",
-   "texte": "Oh !",
-   "voix": "I3",
-   "jeu": "amazed",
-   "prises": 2
-  },
-  {
-   "id": "x-I1-loup",
-   "texte": "Au loup !",
-   "voix": "I1",
-   "jeu": "frightened, shouting",
-   "prises": 2
-  },
-  {
-   "id": "x-I2-loup",
-   "texte": "Au loup !",
-   "voix": "I2",
-   "jeu": "frightened, shouting",
-   "prises": 2
-  },
-  {
-   "id": "x-I3-loup",
-   "texte": "Un loup !",
-   "voix": "I3",
-   "jeu": "frightened, shouting",
-   "prises": 2
-  },
-  {
-   "id": "x-R-loup",
-   "texte": "Au loup !",
-   "voix": "R",
-   "jeu": "frightened, shouting",
-   "prises": 2
-  },
-  {
-   "id": "x-G-loup",
-   "texte": "Un loup !",
-   "voix": "G",
-   "jeu": "frightened",
-   "prises": 2
-  },
-  {
-   "id": "x-I1-bravo",
-   "texte": "Bravo !",
-   "voix": "I1",
-   "jeu": "cheering loudly",
-   "prises": 2
-  },
-  {
-   "id": "x-I2-bravo",
-   "texte": "Bravo ! Bravo !",
-   "voix": "I2",
-   "jeu": "cheering loudly",
-   "prises": 2
-  },
-  {
-   "id": "x-R-bravo",
-   "texte": "Bravo !",
-   "voix": "R",
-   "jeu": "cheering",
-   "prises": 2
-  },
-  {
-   "id": "x-I3-bravo",
-   "texte": "Bravo !",
-   "voix": "I3",
-   "jeu": "cheering loudly",
-   "prises": 2
+   "id": "x-K-hihi",
+   "texte": "Hé hé hé !",
+   "voix": "K",
+   "prises": 3,
+   "suite": true
   }
  ]
 }
