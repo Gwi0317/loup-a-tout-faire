@@ -1,283 +1,51 @@
 {
- "but": "la course contre la tortue",
- "machines": 10,
- "graine": 900,
+ "but": "Miette, et la queue du loup",
+ "machines": 9,
+ "graine": 1200,
  "cfg": 2.0,
  "pas": 10,
  "repliques": [
   {
-   "id": "n0",
-   "texte": "Ce loup est à dix pas de gagner la course. Et pourtant… il va faire demi-tour.",
-   "jeu": "hushed and intriguing, sharing a secret with a child",
-   "prises": 5,
+   "id": "n7",
+   "texte": "La plus petite, c'est Miette.",
+   "jeu": "tender and delighted, introducing an adorable tiny duckling to a child",
+   "prises": 6,
    "voix": "v1"
   },
   {
-   "id": "n0b",
-   "texte": "Tu vas voir pourquoi.",
-   "jeu": "mischievous, smiling",
-   "prises": 4,
+   "id": "n8",
+   "texte": "Il fait la tête… mais regarde sa queue !",
+   "jeu": "whispering mischievously to a child, sharing a funny secret, smiling",
+   "prises": 6,
    "voix": "v1"
   },
   {
-   "id": "n1",
-   "texte": "Tous les ans, le lièvre fait la course contre la tortue. Et tous les ans… il perd.",
-   "jeu": "amused storyteller, dry humour, long pause before the end",
-   "prises": 5,
-   "voix": "v1"
-  },
-  {
-   "id": "n2",
-   "texte": "Et la tortue ? Tu la vois, toi ?",
+   "id": "n9",
+   "texte": "Et Miette ? Tu la vois, toi ?",
    "jeu": "whispering to a child, playful, looking around",
-   "prises": 5,
+   "prises": 6,
    "voix": "v1"
   },
   {
-   "id": "n3",
-   "texte": "C'est la première fois de sa vie… qu'on applaudit le loup.",
-   "jeu": "tender and moved, soft, slow",
-   "prises": 5,
-   "voix": "v1"
+   "id": "m3",
+   "texte": "Allez, mon grand !",
+   "jeu": "cheering loudly, proud and delighted",
+   "prises": 6,
+   "voix": "M"
   },
   {
-   "id": "n5",
-   "texte": "Rien ne sert de courir… quand on est bien accompagné.",
-   "jeu": "warm, peaceful, slow, smiling, end of a bedtime story",
-   "prises": 5,
-   "voix": "v1"
-  },
-  {
-   "id": "n6",
-   "texte": "Et samedi prochain… devine qui appelle !",
-   "jeu": "mischievous, full of curiosity",
-   "prises": 4,
-   "voix": "v1"
-  },
-  {
-   "id": "l1",
-   "texte": "Contre une tortue ? Pff. Facile.",
-   "jeu": "boastful, relaxed, amused",
-   "prises": 5,
-   "voix": "L"
-  },
-  {
-   "id": "l2",
-   "texte": "Bon. Une minute.",
-   "jeu": "grumbling but soft-hearted, resigned",
-   "prises": 5,
-   "voix": "L"
-  },
-  {
-   "id": "l3",
-   "texte": "Bon. Une toute petite minute.",
-   "jeu": "grumbling but soft-hearted, resigned",
-   "prises": 5,
-   "voix": "L"
-  },
-  {
-   "id": "l4",
-   "texte": "Non… Non… Non !",
-   "jeu": "dizzy, spinning round and round, louder each time",
-   "prises": 5,
-   "voix": "L"
-  },
-  {
-   "id": "l5",
-   "texte": "J'avais dit non.",
-   "jeu": "deadpan, sulking, then half smiling",
-   "prises": 5,
-   "voix": "L"
-  },
-  {
-   "id": "l6",
-   "texte": "Bon…",
-   "jeu": "deep resigned sigh",
-   "prises": 4,
-   "voix": "L"
-  },
-  {
-   "id": "l7",
-   "texte": "Hein ?",
-   "jeu": "completely astonished",
-   "prises": 4,
-   "voix": "L"
-  },
-  {
-   "id": "l8",
-   "texte": "Allez. Monte.",
-   "jeu": "gruff but very tender, low voice",
-   "prises": 5,
-   "voix": "L"
-  },
-  {
-   "id": "l9",
-   "texte": "Bonjour.",
-   "jeu": "polite but strained, holding a huge effort, out of breath",
-   "prises": 4,
-   "voix": "L"
-  },
-  {
-   "id": "l10",
-   "texte": "Allez, allez, allez !",
-   "jeu": "running hard, out of breath, determined",
-   "prises": 4,
-   "voix": "L"
-  },
-  {
-   "id": "p1",
-   "texte": "Mais… où il va ?",
-   "jeu": "shocked, worried",
-   "prises": 4,
-   "voix": "P"
-  },
-  {
-   "id": "k1",
-   "texte": "À vos marques… Prêts…",
-   "jeu": "solemn race starter, thrilled",
-   "prises": 5,
-   "voix": "K"
-  },
-  {
-   "id": "goP",
-   "texte": "Partez !",
-   "jeu": "shouting joyfully, race start",
-   "prises": 3,
-   "voix": "P"
-  },
-  {
-   "id": "goB",
-   "texte": "Partez !",
-   "jeu": "shouting joyfully, race start",
-   "prises": 3,
-   "voix": "B"
-  },
-  {
-   "id": "goK",
-   "texte": "Partez !",
-   "jeu": "shouting joyfully, race start",
-   "prises": 3,
-   "voix": "K"
-  },
-  {
-   "id": "alP",
-   "texte": "Allez, le loup ! Allez, le loup !",
-   "jeu": "cheering loudly in a crowd, joyful",
-   "prises": 3,
-   "voix": "P"
-  },
-  {
-   "id": "alB",
-   "texte": "Allez, le loup ! Allez, le loup !",
-   "jeu": "cheering loudly in a crowd, joyful",
-   "prises": 3,
-   "voix": "B"
-  },
-  {
-   "id": "alK",
-   "texte": "Allez, le loup ! Allez, le loup !",
-   "jeu": "cheering loudly in a crowd, joyful",
-   "prises": 3,
-   "voix": "K"
-  },
-  {
-   "id": "alG",
-   "texte": "Allez, le loup ! Allez, le loup !",
-   "jeu": "cheering loudly in a crowd, joyful",
-   "prises": 3,
+   "id": "g3",
+   "texte": "Vas-y, le loup ! Vas-y !",
+   "jeu": "cheering loudly, joyful, jumping up and down",
+   "prises": 6,
    "voix": "G"
   },
   {
-   "id": "alI1",
-   "texte": "Allez, le loup ! Allez, le loup !",
-   "jeu": "cheering loudly in a crowd, joyful",
-   "prises": 3,
-   "voix": "I1"
-  },
-  {
-   "id": "alI2",
-   "texte": "Allez, le loup ! Allez, le loup !",
-   "jeu": "cheering loudly in a crowd, joyful",
-   "prises": 3,
-   "voix": "I2"
-  },
-  {
-   "id": "alI3",
-   "texte": "Allez, le loup ! Allez, le loup !",
-   "jeu": "cheering loudly in a crowd, joyful",
-   "prises": 3,
-   "voix": "I3"
-  },
-  {
-   "id": "alR",
-   "texte": "Allez, le loup ! Allez, le loup !",
-   "jeu": "cheering loudly in a crowd, joyful",
-   "prises": 3,
-   "voix": "R"
-  },
-  {
-   "id": "alC",
-   "texte": "Allez, le loup ! Allez, le loup !",
-   "jeu": "cheering loudly in a crowd, joyful",
-   "prises": 3,
-   "voix": "C"
-  },
-  {
-   "id": "k4",
-   "texte": "La tortue a gagné !",
-   "jeu": "astonished, then joyful announcement",
-   "prises": 5,
-   "voix": "K"
-  },
-  {
-   "id": "g1",
-   "texte": "Mon cerf-volant !",
-   "jeu": "desperate, about to cry",
-   "prises": 5,
-   "voix": "G"
-  },
-  {
-   "id": "g2",
-   "texte": "Merci, le loup !",
-   "jeu": "delighted, laughing",
-   "prises": 4,
-   "voix": "G"
-  },
-  {
-   "id": "m1",
-   "texte": "Oh ! Mon linge ! Mon beau linge !",
-   "jeu": "A very old French grandmother, small frail high voice, panicked and funny",
-   "prises": 6
-  },
-  {
-   "id": "m2",
-   "texte": "Oh ! Merci, mon grand !",
-   "jeu": "A very old French grandmother, small frail high voice, tender and delighted",
-   "prises": 6
-  },
-  {
-   "id": "t1",
-   "texte": "Bonjour… … Merci.",
-   "jeu": "An extremely old woman, very slow, very deep calm kind voice, speaking extremely slowly",
-   "prises": 6
-  },
-  {
-   "id": "v1",
-   "texte": "J'en ai marre ! Vas-y, toi ! … Encore ?",
-   "jeu": "A nervous skinny man, high-pitched nasal voice, whining and exasperated, comical",
-   "prises": 6
-  },
-  {
-   "id": "d1",
-   "texte": "Coin… coin… coin…",
-   "jeu": "A tiny sad cartoon duckling voice, shy and hesitant",
-   "prises": 5
-  },
-  {
-   "id": "d2",
-   "texte": "Coin ! Coin ! Coin !",
-   "jeu": "A tiny joyful cartoon duckling voice, fast",
-   "prises": 5
+   "id": "l11",
+   "texte": "Euh… De rien.",
+   "jeu": "very embarrassed and shy, gruff but touched",
+   "prises": 6,
+   "voix": "L"
   }
  ]
 }
